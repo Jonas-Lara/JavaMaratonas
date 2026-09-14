@@ -15,7 +15,7 @@ public class MessageFile implements Serializable, Message {
 
     @Override
     public void printInTerminal() {
-        System.out.printf("Message: %s%nHash: %s", name, hashFile);
+        System.out.printf("Message: %s%nHash: %s%n%n", name, hashFile);
     }
 
     public byte[] getRawData() {

@@ -21,7 +21,7 @@ public class SendMessageText implements Command {
     @Override
     public void execute() {
         System.out.println("=== Enviar mensagem de texto ===");
-        System.out.print("Digite o caminho completo do arquivo: ");
+        System.out.print("Digite a mensagem: ");
         try{
             MessageText message = MessageFactory.createMessageText(scanner.nextLine());
             connection.send(message);

@@ -17,6 +17,7 @@ public class AppServer {
         Handler handler = new Handler();
 
         try (Server server = new Server(port, handler)) {
+            System.out.println("Hello Server");
             server.start();
         } catch (IOException e) {
             System.out.println("Falha ao iniciar servidor: " + e.getMessage());

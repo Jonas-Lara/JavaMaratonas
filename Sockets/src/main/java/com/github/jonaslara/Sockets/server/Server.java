@@ -29,6 +29,7 @@ public class Server implements AutoCloseable {
         this.serverSocket = new ServerSocket(port);
         this.executor = Executors.newVirtualThreadPerTaskExecutor();
         this.handler = handler;
+        System.out.println("ServerSocket listening in: " + port);
     }
 
     public void start() throws IOException {

@@ -13,7 +13,7 @@ public class MessageExit implements Serializable, Message {
 
     @Override
     public void printInTerminal() {
-       System.out.printf("Mensagem de Saída: $s%n", message);
+       System.out.printf("Mensagem de Saída: %s%n%n", message);
     }
 
     public String getMessage() {

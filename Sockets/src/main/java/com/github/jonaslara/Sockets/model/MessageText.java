@@ -13,7 +13,7 @@ public class MessageText implements Message, Serializable {
 
     @Override
     public void printInTerminal() {
-        System.out.printf("Mensagem: $s%n", message);
+        System.out.printf("Mensagem: %s%n%n", message);
     }
 
     public String getMessage() {

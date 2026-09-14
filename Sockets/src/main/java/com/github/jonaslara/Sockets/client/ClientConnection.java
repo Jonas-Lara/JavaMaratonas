@@ -15,6 +15,7 @@ public class ClientConnection implements AutoCloseable {
         this.socket = new Socket(host, port);
         this.output = new ObjectOutputStream(socket.getOutputStream());
         this.output.flush();
+        this.output.reset();
     }
 
     public void send(Message message) throws IOException {
